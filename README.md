@@ -379,3 +379,10 @@ BeatAPI-authored summaries and documentation are CC BY 4.0. Validation code is M
 - **Interactive Web Gallery:** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — visual showcases & community sightings tracker
 - **Open-Source Video & Code Repo:** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — pure Claude Opus 5.6 WebGPU, Three.js & SVG demos
 - **API Starter Kit:** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) — Python, Node.js, TypeScript & cURL ready for Day-1 swap
+
+## Launching Soon on BeatAPI: Seedance 2.6 & Seedance 2.6 Flash
+
+- **Official API Page:** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — officially announced Dec 16, 2026 at Volcano Engine FORCE (up to 45s & 70 references; API model IDs launching soon)
+- **Prompt Gallery & Live Baselines:** [BeatAPI/awesome-seedance-2-6-prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — real Seedance 2.6 showcases + Seedance 2.5 & HappyWan live baselines
+- **API Starter Kit & PyPI CLI:** [BeatAPI/seedance-2-6-api](https://github.com/BeatAPI/seedance-2-6-api) — Day-1 availability probe (`beatapi-seedance-2-6`) + Python / Node.js / TypeScript / cURL starters
+- **MCP Server & n8n Node:** [BeatAPI/seedance-2-6-mcp](https://github.com/BeatAPI/seedance-2-6-mcp) · [BeatAPI/n8n-nodes-seedance-2-6](https://github.com/BeatAPI/n8n-nodes-seedance-2-6)
