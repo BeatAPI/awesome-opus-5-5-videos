@@ -360,3 +360,9 @@ A playable one on one card game concept with pixel art presentation.
 这批案例目前全部标记为 `source-listed`：它们来自 [上游合集](https://github.com/yihui-dev/awesome-opus5-5-videos)，BeatAPI 尚未逐条核对原帖或自行复现。我们使用原创摘要和链接，不在此镜像第三方提示词、图片或视频。
 
 欢迎阅读[贡献说明](CONTRIBUTING.md)提交新案例、纠错或提出下架请求。BeatAPI 自写文档与摘要采用 CC BY 4.0；校验代码采用 MIT；第三方内容仍归原权利人所有，详见[许可说明](LICENSE.md)。
+
+## 下一代追踪：Claude Opus 5.6
+
+- **官网交互式画廊：** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — 可视化案例与社区线索追踪
+- **开源视频与代码画廊：** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 纯 Claude Opus 5.6 WebGPU、Three.js 与 SVG 演示
+- **API 开发起步包：** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) — Python / Node.js / TypeScript / cURL 开箱即用

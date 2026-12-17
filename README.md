@@ -372,3 +372,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). New cases need the original creator post
 ## Rights
 
 BeatAPI-authored summaries and documentation are CC BY 4.0. Validation code is MIT. Third-party posts, prompts, names, media, and linked pages retain their owners' rights; this repository does not relicense them. See [LICENSE.md](LICENSE.md).
+
+## Next-Gen Watchlist: Claude Opus 5.6
+
+- **Interactive Web Gallery:** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — visual showcases & community sightings tracker
+- **Open-Source Video & Code Repo:** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — pure Claude Opus 5.6 WebGPU, Three.js & SVG demos
+- **API Starter Kit:** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) — Python, Node.js, TypeScript & cURL ready for Day-1 swap
