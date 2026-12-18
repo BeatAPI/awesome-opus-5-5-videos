@@ -205,9 +205,9 @@ BeatAPI-authored summaries and documentation are CC BY 4.0. Validation code is M
 - **Open-Source Video & Code Repo:** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — pure Claude Opus 5.6 WebGPU, Three.js & SVG demos
 - **API Starter Kit:** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) — Python, Node.js, TypeScript & cURL ready for Day-1 swap
 
-## Launching Soon on BeatAPI: Seedance 2.6 & Seedance 2.6 Flash
+## LIVE Now on BeatAPI: Seedance 2.6 & Seedance 2.6 Flash
 
-- **Official API Page:** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — BytePlus ModelArk specs confirmed (Flagship: 4–30s, 720p/1080p/native 4K, up to 50 refs, Video Edit & Extend; Flash: 4–30s, 720p/1080p, up to 20 refs; BeatAPI gateway Coming Soon)
+- **Official API Page:** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — BytePlus ModelArk specs confirmed (Flagship: 4–30s, 720p/1080p/native 4K, up to 50 refs, Video Edit & Extend; Flash: 4–30s, 720p/1080p, up to 20 refs; LIVE now (20% off launch pricing) · [API Docs](https://docs.beatapi.io/api-reference/video-api/seedance-2-6))
 - **Prompt Gallery & Live Baselines:** [BeatAPI/awesome-seedance-2-6-prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — real Seedance 2.6 showcases + Seedance 2.5 & HappyWan live baselines
 - **API Starter Kit & PyPI CLI:** [BeatAPI/seedance-2-6-api](https://github.com/BeatAPI/seedance-2-6-api) — Day-1 availability probe (`beatapi-seedance-2-6`) + Python / Node.js / TypeScript / cURL starters
 - **MCP Server & n8n Node:** [BeatAPI/seedance-2-6-mcp](https://github.com/BeatAPI/seedance-2-6-mcp) · [BeatAPI/n8n-nodes-seedance-2-6](https://github.com/BeatAPI/n8n-nodes-seedance-2-6)
