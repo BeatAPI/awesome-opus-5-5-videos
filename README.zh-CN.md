@@ -199,3 +199,10 @@
 - **提示词画廊与现网基线：** [BeatAPI/awesome-seedance-2-6-prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — Seedance 2.6 实测案例 + Seedance 2.5 / HappyWan 现网基线
 - **API 起步包与 PyPI CLI：** [BeatAPI/seedance-2-6-api](https://github.com/BeatAPI/seedance-2-6-api) — Day-1 探测工具（`beatapi-seedance-2-6`）与 Python / Node.js / TypeScript / cURL 示例
 - **MCP 服务器与 n8n 节点：** [BeatAPI/seedance-2-6-mcp](https://github.com/BeatAPI/seedance-2-6-mcp) · [BeatAPI/n8n-nodes-seedance-2-6](https://github.com/BeatAPI/n8n-nodes-seedance-2-6)
+
+## BeatAPI 已上线：Muse Video 2（$0.01/秒）与 Muse Image 2（$0.008/张）
+
+- **Muse Video 2 API（$0.01/秒 · 较 Meta 官方省 87.5%）：** [beatapi.io/muse-video-2-api](https://beatapi.io/muse-video-2-api)（[接口文档](https://docs.beatapi.io/api-reference/video-api/muse-video-2)）— 4–30s 720p 原生同步音频与 1–10 路 `reference_images`
+- **Muse Image 2 API（$0.008/张 全画幅同价）：** [beatapi.io/muse-image-2-api](https://beatapi.io/muse-image-2-api)（[接口文档](https://docs.beatapi.io/api-reference/image-api/muse-image-2)）— 文生图与最多 10 图参考编辑
+- **提示词画廊与开发生态：** [BeatAPI/awesome-muse-video-2-prompts](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [BeatAPI/muse-video-2-api](https://github.com/BeatAPI/muse-video-2-api) · [BeatAPI/muse-video-2-mcp](https://github.com/BeatAPI/muse-video-2-mcp) · [BeatAPI/n8n-nodes-muse-video-2](https://github.com/BeatAPI/n8n-nodes-muse-video-2)
+- **ComfyUI 自定义节点：** [BeatAPI/comfyui-muse-video-2](https://github.com/BeatAPI/comfyui-muse-video-2) — Muse Image 2 -> Muse Video 2 多参考工作流
