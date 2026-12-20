@@ -206,3 +206,10 @@
 - **Muse Image 2 API（$0.008/张 全画幅同价）：** [beatapi.io/muse-image-2-api](https://beatapi.io/muse-image-2-api)（[接口文档](https://docs.beatapi.io/api-reference/image-api/muse-image-2)）— 文生图与最多 10 图参考编辑
 - **提示词画廊与开发生态：** [BeatAPI/awesome-muse-video-2-prompts](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [BeatAPI/muse-video-2-api](https://github.com/BeatAPI/muse-video-2-api) · [BeatAPI/muse-video-2-mcp](https://github.com/BeatAPI/muse-video-2-mcp) · [BeatAPI/n8n-nodes-muse-video-2](https://github.com/BeatAPI/n8n-nodes-muse-video-2)
 - **ComfyUI 自定义节点：** [BeatAPI/comfyui-muse-video-2](https://github.com/BeatAPI/comfyui-muse-video-2) — Muse Image 2 -> Muse Video 2 多参考工作流
+
+## BeatAPI 现已上线：Midjourney V9 API
+
+- **Midjourney V9 API（LIVE on BeatAPI）：** [beatapi.io/midjourney-api](https://beatapi.io/midjourney-api) — **`$0.085` / 4 张图（standard & HD）· `$0.10` / 4K（1 张图 ~6K）· 无需 Discord · 按量计费（Pay-as-you-go）· 失败任务 100% 自动退款**
+- **官网可视化提示词画廊：** [beatapi.io/midjourney-v9-prompts](https://beatapi.io/midjourney-v9-prompts) — Midjourney V9 精选视觉案例与可复制提示词
+- **开源提示词画廊仓库：** [BeatAPI/awesome-midjourney-v9-prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V9 开源提示词库与 API 接入示例
+

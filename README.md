@@ -218,3 +218,10 @@ BeatAPI-authored summaries and documentation are CC BY 4.0. Validation code is M
 - **Muse Image 2 API ($0.008/img flat):** [beatapi.io/muse-image-2-api](https://beatapi.io/muse-image-2-api) ([API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2)) — text-to-image & up to 10-image editing across all aspect ratios
 - **Prompt Gallery & Starter Kit:** [BeatAPI/awesome-muse-video-2-prompts](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [BeatAPI/muse-video-2-api](https://github.com/BeatAPI/muse-video-2-api) · [BeatAPI/muse-video-2-mcp](https://github.com/BeatAPI/muse-video-2-mcp) · [BeatAPI/n8n-nodes-muse-video-2](https://github.com/BeatAPI/n8n-nodes-muse-video-2)
 - **ComfyUI Custom Nodes:** [BeatAPI/comfyui-muse-video-2](https://github.com/BeatAPI/comfyui-muse-video-2) — Muse Image 2 -> Muse Video 2 multi-reference workflows
+
+## LIVE Now on BeatAPI: Midjourney V9 API
+
+- **Midjourney V9 API (LIVE on BeatAPI):** [beatapi.io/midjourney-api](https://beatapi.io/midjourney-api) — **`$0.085` / 4 images (standard & HD) · `$0.10` / 4K (1 image ~6K) · No Discord required · Pay-as-you-go · 100% failed-task refund**
+- **Interactive Prompt Gallery:** [beatapi.io/midjourney-v9-prompts](https://beatapi.io/midjourney-v9-prompts) — visual Midjourney V9 showcases & copyable prompts on BeatAPI
+- **Open-Source Prompt Repo:** [BeatAPI/awesome-midjourney-v9-prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V9 curated prompt gallery & API integration examples
+
