@@ -198,12 +198,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). New cases need the original creator post
 
 BeatAPI-authored summaries and documentation are CC BY 4.0. Validation code is MIT. Third-party posts, prompts, names, media, and linked pages retain their owners' rights; this repository does not relicense them. See [LICENSE.md](LICENSE.md).
 
-## Next-Gen Watchlist: Claude Opus 5.6
+## LIVE Now on BeatAPI: Claude Opus 5.6 & Sonnet 5.6 (65% Off)
 
-- **Official API Page:** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — Day-1 availability tracker & unified API access
-- **Interactive Web Gallery:** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — visual showcases & community sightings tracker
-- **Open-Source Video & Code Repo:** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — pure Claude Opus 5.6 WebGPU, Three.js & SVG demos
-- **API Starter Kit:** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) — Python, Node.js, TypeScript & cURL ready for Day-1 swap
+- **Official API Page:** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — LIVE `claude-opus-5-6` (`$1.40/$7.00` per 1M, Cached `$0.07`, 1M context) & `claude-sonnet-5-6` (`$0.70/$3.50`, 65% off Anthropic official · [Claude Messages API Docs](https://docs.beatapi.io/api-reference/text-api/claude-messages))
+- **Interactive Web Gallery:** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — visual pure-code & WebGPU showcases on BeatAPI
+- **Open-Source Video & Code Repo:** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 102 curated Claude Opus 5.6 WebGPU, Three.js & SVG demos
+- **API Starter Kit, MCP & n8n:** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) · [BeatAPI/claude-opus-5-6-mcp](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [BeatAPI/n8n-nodes-claude-opus-5-6](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)
 
 ## LIVE Now on BeatAPI: Seedance 2.6 & Seedance 2.6 Flash
 
