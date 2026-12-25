@@ -1,6 +1,6 @@
 # Shader driven showreel
 
-[All Cases](../../README.md) · [Web Video Gallery](https://beatapi.io/opus-5-5-videos?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-5-videos) · [Claude Opus 5.5 API](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-5-videos)
+[All Cases](../../README.md) · [Web Video Gallery](https://beatapi.io/opus-5-5-videos?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-5-videos) · [Claude Opus 5.5 API](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-5-videos)
 
 <a href="https://skillry.dev/ai-videos/opus-5-5/lukasersil-726495">
   <img src="https://media.skillry.dev/opus-5-5/lukasersil-726495/preview.webp" alt="External video preview: Shader driven showreel" width="720" />
@@ -22,4 +22,4 @@ A high energy motion portfolio concept combining Three.js, shader effects, Canva
 
 This repository does not host third-party videos, thumbnails, or prompt text. Third-party posts, prompts, and media retain their original creators’ rights. BeatAPI-authored metadata and summaries are CC BY 4.0.
 
-[Browse Web Gallery](https://beatapi.io/opus-5-5-videos?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-5-videos) · [Claude Opus 5.5 API](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-5-videos) · [中文页面](https://beatapi.io/zh/opus-5-5-videos?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-5-videos) · [中文 API](https://beatapi.io/zh/claude-opus-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-5-videos)
+[Browse Web Gallery](https://beatapi.io/opus-5-5-videos?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-5-videos) · [Claude Opus 5.5 API](https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-5-videos) · [中文页面](https://beatapi.io/zh/opus-5-5-videos?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-5-videos) · [中文 API](https://beatapi.io/zh/claude-opus-5-5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-5-videos)

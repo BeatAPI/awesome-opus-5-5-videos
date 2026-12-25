@@ -8,7 +8,7 @@ const checkOnly = process.argv.includes('--check');
 const startMarker = '<!-- GENERATED_CASE_GALLERY_START -->';
 const endMarker = '<!-- GENERATED_CASE_GALLERY_END -->';
 
-const UTM = 'utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-5-videos';
+const UTM = 'utm_source=github&utm_medium=referral&utm_campaign=awesome-opus-5-5-videos';
 const GALLERY_EN = `https://beatapi.io/opus-5-5-videos?${UTM}`;
 const GALLERY_ZH = `https://beatapi.io/zh/opus-5-5-videos?${UTM}`;
 const API_EN = `https://beatapi.io/claude-opus-5-5-api?${UTM}`;
